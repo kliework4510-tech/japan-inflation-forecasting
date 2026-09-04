@@ -1,5 +1,5 @@
 # japan-inflation-forecasting
-マクロ経済変数を用いた日本CPI予測（Prophetモデル・日銀見通し比較）
+マクロ経済変数を用いた日本CPI予測（Prophetモデル・日銀見通し比較）です。
 # CPI予測モデル（外生変数を用いた時系列分析）
 
 ## 概要
